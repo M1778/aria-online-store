@@ -245,7 +245,7 @@
       var card = document.createElement('div');
       card.className = 'product';
       card.innerHTML = '<div class="photo"><img src="' + p.img + '" alt="' + p.name + '"></div>' +
-        '<h3>' + p.name + '</h3>' +
+        '<h3><a href="product-details.html?id=' + p.id + '">' + p.name + '</a></h3>' +
         '<p class="cat">' + p.catName + '</p>' +
         '<p class="desc">' + p.desc + '</p>' +
         '<div class="buy"><span class="price">' + money(p.price) + '</span>' +
